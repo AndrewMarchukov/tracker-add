@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 ENV TORRENTLIST=https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt
 
